@@ -58,3 +58,35 @@ Sistema de recomendação
 
 Medicina 
 
+
+
+
+
+**As IAs erram com frequência?**
+
+Fornecimento de informações incorretas pode fazer que a IA não entrega a resposta
+
+correta ou o que vc espera
+
+
+
+**Conclusão** 
+
+A IA é uma ferramenta poderá com o potencial de transformar muitas áreas de nossas vidas
+
+
+
+
+
+**Crie e edite imagens com IA**
+
+FreePIk - Banco de imagens
+
+
+
+
+
+
+
+
+
