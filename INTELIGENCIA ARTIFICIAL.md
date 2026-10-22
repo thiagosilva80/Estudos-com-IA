@@ -14,7 +14,47 @@ realizamos uma série de tarefas.
 
 &#x20;**O que ela pode fazer?**
 
-**\***Pode incluir tarefas como redigir e-mails, relatórios e até mesmo codificar
+Pode incluir tarefas como redigir e-mails, relatórios e até mesmo codificar
 
 (Sugestão de código para auxiliar seu trabalho)
+
+
+
+
+
+**Como baixar IA no seu PC?**
+
+entrar na site LMSTUDIO.IA
+
+baixe o app
+
+
+
+**O que é Inteligência Artificial?**
+
+A IA é um ramo de ciência da computação que busca criar sistemas que imitam
+
+ou simulam a Inteligência Artificial.
+
+
+
+Exemplos de IA que já existiam(Waze, Google mapas, Alexia, Spotify, etc.)
+
+
+
+**Como funciona a IA?**
+
+a IA opera através do aprendizado a partir dos dados
+
+
+
+**Aplicações de Inteligências Artificiais**
+
+Drones de guerras
+
+Carros autônomos 
+
+Sistema de recomendação 
+
+Medicina 
 
