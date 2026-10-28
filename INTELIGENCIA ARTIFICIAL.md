@@ -90,6 +90,12 @@ Esses sistemas são treinados usando grandes conjuntos de dados
 e algoritmos que lhes permitem melhorar seu desempenho com base
 na experiencia
 
+**Deep Learning**
+
+O Deep Learning é inspirado na estrutura e função de cerebro humano, especificamente
+em uma construção chamada redes neurais.
+
+Deep Learning toma descisões baseadas nas caracteristica aprofundadas.
 
 
 
