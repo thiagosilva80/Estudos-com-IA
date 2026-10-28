@@ -83,6 +83,7 @@ A IA é uma ferramenta poderá com o potencial de transformar muitas áreas de n
 FreePIk - Banco de imagens
 
 **Machine Learning**
+
 Foca em desenvolver sistemas capazes de aprender a partir de dados
 
 Esses sistemas são treinados usando grandes conjuntos de dados
