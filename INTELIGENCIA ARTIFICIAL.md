@@ -66,7 +66,7 @@ Medicina
 
 Fornecimento de informações incorretas pode fazer que a IA não entrega a resposta
 
-correta ou o que vc espera
+correta ou o que voce espera
 
 
 
