@@ -98,6 +98,18 @@ em uma construção chamada redes neurais.
 Deep Learning toma descisões baseadas nas caracteristica aprofundadas.
 
 
+**Large Language Model**
+
+São um tipo de inteligência artificial que são treinados em grandes quantidades de 
+dados de texto.
+Ex: Livros, Artigos, Codigos e outros formatos de texto.
+
+
+LLm´s São capazes de aprender padrões e isso permite que ele gere texto, idiomas, escrever 
+conteúdo criativo e responder de forma informativa.
+
+
+
 
 
 
