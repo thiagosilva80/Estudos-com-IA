@@ -109,6 +109,15 @@ LLm´s São capazes de aprender padrões e isso permite que ele gere texto, idio
 conteúdo criativo e responder de forma informativa.
 
 
+**Assistente Virtual - (hugging chat)**
+
+Como instalar?
+-pesquise hungging chat no google e instale
+-crie uma conta 
+
+o hugging chat é um assistente virtual que pode te ajudar em tarefas/projetos e também é
+possivel integrar IAs , usar varios modelos tambem sobre ia e auxiliar em estudos
+
 
 
 
