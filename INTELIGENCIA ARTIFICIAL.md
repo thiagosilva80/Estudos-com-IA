@@ -119,6 +119,12 @@ o hugging chat é um assistente virtual que pode te ajudar em tarefas/projetos e
 possivel integrar IAs , usar varios modelos tambem sobre ia e auxiliar em estudos
 
 
+**Chatbot(Simulando conversas humanas)**
+
+Chatbot são programas projetados para simular conversas humanas
+
+Elas podem aprender com integrações anteriores, ou seja, ela se adapta ao longo do tempo e forneces reposta
+mais personalizada
 
 
 
