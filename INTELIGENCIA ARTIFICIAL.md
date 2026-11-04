@@ -157,10 +157,13 @@ prompt é uma instrução ou estimulo dado para o sistema para obter resposta ou
 - temos que ser bem especifico para pergunta a IA para que ele de uma resposta mais certa e que seja mais detalhada
 - fazer um bom prompt é o segredo
 
+**Chatgpt ou Gemini**
 
+a diferença entre eles o gemini é treinado para livros, artigos, codigos e conversa da web. Isso significa que o gemini tem um conhecimento mais amplo do que o chatgpt, que é treinado em conjunto de dados de texto e codigo.
 
+Com o resultado, gemini é melhor em respnder as suas perguntas de forma abrangente e informativa
 
-
+já o chatgpt é melhor em gerar textos criativo, como poemas, codigos, scripts, carta, email, etc.
 
 
 
