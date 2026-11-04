@@ -150,6 +150,13 @@ ele mostras todas as noticias e a origem de todas as resposta que ela dá.
 
 Ela tambem pode gerar imagens de acordo com a resposta que ela deu.
 
+**Prompts**
+
+prompt é uma instrução ou estimulo dado para o sistema para obter resposta ou comportamento especifico.
+
+- temos que ser bem especifico para pergunta a IA para que ele de uma resposta mais certa e que seja mais detalhada
+- fazer um bom prompt é o segredo
+
 
 
 
