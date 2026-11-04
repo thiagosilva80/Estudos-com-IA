@@ -134,6 +134,15 @@ PLN seria a interação entre computadores e linguagem humana
 Seu objetivo é que eles entendam, interpretam, respondam de forma que seja tanto valiosa quanto significativo 
 
 
+**A Base da Linguagem para IA**
+
+-TOKENS
+
+*Refere-se a uma unidade individual de informação ou dados
+
+*Tokens pode ser frase, palavras ou caracteres dependendo do contexto
+
+
 
 
 
