@@ -127,6 +127,16 @@ Elas podem aprender com integrações anteriores, ou seja, ela se adapta ao long
 mais personalizada
 
 
+**PLN - Processamento Linguagem Natural**
+
+PLN seria a interação entre computadores e linguagem humana
+
+Seu objetivo é que eles entendam, interpretam, respondam de forma que seja tanto valiosa quanto significativo 
+
+
+
+
+
 
 
 
