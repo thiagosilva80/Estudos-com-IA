@@ -143,6 +143,13 @@ Seu objetivo é que eles entendam, interpretam, respondam de forma que seja tant
 *Tokens pode ser frase, palavras ou caracteres dependendo do contexto
 
 
+**Perplexity IA**
+
+Perplexity ia é uma ferramenta semelhante ao chatgpt, gemini, claude , etc. Porem ele tem um diferencial
+ele mostras todas as noticias e a origem de todas as resposta que ela dá.
+
+Ela tambem pode gerar imagens de acordo com a resposta que ela deu.
+
 
 
 
