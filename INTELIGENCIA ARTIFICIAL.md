@@ -166,5 +166,10 @@ Com o resultado, gemini é melhor em respnder as suas perguntas de forma abrange
 já o chatgpt é melhor em gerar textos criativo, como poemas, codigos, scripts, carta, email, etc.
 
 
+**Napkin**
+
+È uma IA que faz desenho para de acordo com o seu prompt, serve para colocar em trabalhos acadêmicos, ou até mesmo em decorações
+
+
 
 
