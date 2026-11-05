@@ -170,6 +170,24 @@ já o chatgpt é melhor em gerar textos criativo, como poemas, codigos, scripts,
 
 È uma IA que faz desenho para de acordo com o seu prompt, serve para colocar em trabalhos acadêmicos, ou até mesmo em decorações
 
+**Engenharia de prompt**
+
+*Atoo de ensinar uma IA a realizar uma tarefa é frequentemente referido como prompting.
+
+Este processo é um pouco como dar instruções a um amigo: fornecemos á IA uma serie de orientações(prompt).
+
+ser mais detalhado ao dar fazer um prompt para IA, para que ela de a reposta que precisamos.
+
+ex: qual o clima hoje? (errado)
+
+como deve ser:
+
+ex:Quero saber qual é o clima de tabõao da serra em são paulo(certo)
+
+
+
+
+
 
 
 
