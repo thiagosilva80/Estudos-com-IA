@@ -187,7 +187,10 @@ ex:Quero saber qual é o clima de tabõao da serra em são paulo(certo)
 
 **Notebook LM**
 
-IA que lê planilhas , pdf , documentos ,apresentação e
+IA que lê planilhas , pdf , documentos ,apresentação e etc. Ela pode compreender, organizar todo os
+conteudos para voce em poucos minutos.
+
+Essa IA gera resumos, guias de estudos, sumariao, perguntas e etc.
 
 
 
