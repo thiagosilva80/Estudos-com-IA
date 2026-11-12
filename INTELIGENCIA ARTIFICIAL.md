@@ -192,6 +192,12 @@ conteudos para voce em poucos minutos.
 
 Essa IA gera resumos, guias de estudos, sumariao, perguntas e etc.
 
+**Prompts de Atuação**
+
+-Aprimorando Email:
+
+exemplo de prompt: Você é um especialista em comunicação, Elabora um e-mail para seu cliente avisando sobre atraso no cronograma de entrega devido problemas logisticos.
+
 
 
 
