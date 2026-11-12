@@ -185,6 +185,11 @@ como deve ser:
 ex:Quero saber qual é o clima de tabõao da serra em são paulo(certo)
 
 
+**Notebook LM**
+
+IA que lê planilhas , pdf , documentos ,apresentação e
+
+
 
 
 
