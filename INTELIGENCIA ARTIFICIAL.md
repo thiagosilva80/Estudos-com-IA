@@ -199,7 +199,14 @@ Essa IA gera resumos, guias de estudos, sumariao, perguntas e etc.
 exemplo de prompt: Você é um especialista em comunicação, Elabora um e-mail para seu cliente avisando sobre atraso no cronograma de entrega devido problemas logisticos.
 
 
+**Formalizando Prompts**
 
+Formalizando Prompts — Definição
+1. Papel: um papel a ser assumido (ex.: agir como engenheiro ou professor).
+2. Instrução ou tarefa: o que a IA deve fazer.
+3. Pergunta: o que você deseja saber (ex.: qual é a capital do Brasil?).
+4. Contexto: informações adicionais que ajudam a entender a pergunta.
+5. Exemplos: amostras para orientar e guiar a resposta.
 
 
 
