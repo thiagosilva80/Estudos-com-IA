@@ -1,0 +1,96 @@
+
+# 💬 Modelos de Linguagem e PLN
+
+## 1. Large Language Models (LLMs)
+
+Large Language Models, ou Grandes Modelos de Linguagem, são modelos de Inteligência Artificial treinados utilizando grandes quantidades de dados.
+
+Esses dados podem incluir:
+
+- Livros.
+- Artigos.
+- Códigos de programação.
+- Documentos.
+- Conteúdos disponíveis na internet.
+- Outros formatos de texto.
+
+Os LLMs são capazes de aprender padrões da linguagem, permitindo que realizem diferentes tarefas.
+
+### O que os LLMs podem fazer?
+
+- Gerar textos.
+- Traduzir idiomas.
+- Escrever conteúdos criativos.
+- Responder perguntas.
+- Auxiliar na programação.
+- Resumir documentos.
+- Explicar conceitos.
+
+### Exemplos de famílias de modelos
+
+- GPT.
+- Gemini.
+- Claude.
+- Llama.
+- Mistral.
+- DeepSeek.
+
+## 2. PLN — Processamento de Linguagem Natural
+
+O Processamento de Linguagem Natural (PLN) é uma área da Inteligência Artificial responsável pela interação entre computadores e a linguagem humana.
+
+Seu objetivo é permitir que os computadores processem, interpretem e respondam à linguagem de maneira útil e significativa.
+
+### Aplicações do PLN
+
+- Tradução automática.
+- Assistentes virtuais.
+- Chatbots.
+- Análise de sentimentos.
+- Resumo de textos.
+- Reconhecimento de linguagem.
+
+## 3. Tokens — A base da linguagem para IA
+
+Tokens são unidades de informação utilizadas pelos modelos de linguagem para processar textos.
+
+Um token pode representar:
+
+- Uma palavra.
+- Parte de uma palavra.
+- Um caractere.
+- Um sinal de pontuação.
+
+A divisão depende do modelo e do método de tokenização utilizado.
+
+### Exemplo ilustrativo
+
+Frase: "Estou estudando Inteligência Artificial."
+
+O modelo divide essa frase em pequenas unidades chamadas tokens para processar as informações.
+
+A quantidade exata de tokens depende do modelo utilizado.
+
+### Por que os tokens são importantes?
+
+- Influenciam o custo de utilização de algumas APIs.
+- Determinam parte da capacidade de processamento.
+- Estão relacionados ao limite de contexto dos modelos.
+
+## 4. Chatbots — Simulando conversas humanas
+
+Chatbots são programas projetados para simular conversas humanas.
+
+Eles podem responder perguntas, auxiliar usuários e automatizar atendimentos.
+
+Alguns chatbots utilizam informações de interações anteriores para oferecer respostas mais personalizadas.
+
+Entretanto, nem todos aprendem automaticamente com cada conversa. Alguns apenas utilizam o histórico como contexto.
+
+### Exemplos de utilização
+
+- Atendimento ao cliente.
+- Suporte técnico.
+- Assistentes de estudos.
+- Atendimento automatizado.
+- Sistemas empresariais.
