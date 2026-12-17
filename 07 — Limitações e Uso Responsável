@@ -1,0 +1,72 @@
+
+# ⚠️ Limitações e Uso Responsável da IA
+
+## 1. As Inteligências Artificiais erram?
+
+Sim. As Inteligências Artificiais podem fornecer informações incorretas ou respostas diferentes daquelas esperadas pelo usuário.
+
+O fornecimento de informações incorretas, incompletas ou pouco específicas pode prejudicar a qualidade da resposta.
+
+Entretanto, mesmo quando o usuário fornece instruções corretas, a IA ainda pode cometer erros.
+
+## 2. Principais motivos para erros
+
+- Falta de contexto.
+- Informações incorretas.
+- Prompts pouco específicos.
+- Limitações dos modelos.
+- Dados desatualizados.
+- Interpretação incorreta da solicitação.
+- Padrões incorretos aprendidos durante o treinamento.
+
+## 3. Alucinações da IA
+
+Alucinação é um termo utilizado para descrever situações em que a IA gera informações incorretas ou inventadas, apresentando-as como se fossem verdadeiras.
+
+### Exemplos
+
+- Inventar referências.
+- Apresentar informações inexistentes.
+- Gerar códigos com erros.
+- Informar dados incorretos.
+- Inventar funcionalidades de ferramentas.
+
+## 4. Como reduzir os erros?
+
+- Criar prompts claros e específicos.
+- Fornecer contexto.
+- Verificar as fontes.
+- Comparar informações.
+- Revisar as respostas.
+- Testar os códigos gerados.
+- Consultar documentações oficiais.
+
+## 5. Segurança e privacidade
+
+Ao utilizar ferramentas de Inteligência Artificial, é importante proteger informações pessoais e profissionais.
+
+### Informações que não devem ser compartilhadas sem autorização
+
+- Senhas.
+- Chaves de API.
+- Tokens de autenticação.
+- Dados pessoais de clientes.
+- Informações bancárias.
+- Documentos confidenciais.
+- Informações internas de empresas.
+
+## 6. O papel do desenvolvedor
+
+A Inteligência Artificial deve ser utilizada como uma ferramenta de apoio ao desenvolvimento.
+
+O profissional precisa compreender o funcionamento do código, identificar possíveis problemas e validar os resultados gerados.
+
+Utilizar IA não significa deixar de estudar programação.
+
+## 7. Conclusão
+
+A Inteligência Artificial é uma ferramenta poderosa, com potencial para transformar muitas áreas de nossas vidas.
+
+Entretanto, seu uso exige responsabilidade, conhecimento, pensamento crítico e verificação das informações.
+
+O objetivo é utilizar a tecnologia como uma aliada para aprimorar nossas habilidades.
