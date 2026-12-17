@@ -1,0 +1,57 @@
+
+# 🤖 Machine Learning e Deep Learning
+
+## 1. Machine Learning
+
+Machine Learning, também conhecido como Aprendizado de Máquina, é uma área da Inteligência Artificial focada em desenvolver sistemas capazes de aprender padrões a partir de dados.
+
+Esses sistemas são treinados utilizando conjuntos de dados e algoritmos que permitem melhorar seu desempenho com base na experiência adquirida durante o treinamento.
+
+### Como funciona?
+
+1. Coleta de dados.
+2. Preparação dos dados.
+3. Treinamento do modelo.
+4. Identificação de padrões.
+5. Avaliação dos resultados.
+6. Utilização do modelo para realizar previsões.
+
+### Exemplos de aplicações
+
+- Sistemas de recomendação.
+- Previsão de vendas.
+- Detecção de fraudes.
+- Identificação de spam.
+- Reconhecimento de padrões.
+
+## 2. Deep Learning
+
+Deep Learning, também conhecido como Aprendizado Profundo, é uma subárea do Machine Learning.
+
+Seu funcionamento utiliza redes neurais artificiais, que foram parcialmente inspiradas na estrutura dos neurônios do cérebro humano.
+
+Essas redes possuem múltiplas camadas que permitem identificar características e padrões complexos nos dados.
+
+O Deep Learning pode realizar previsões e classificações com base nas características aprendidas durante o treinamento.
+
+### Exemplos de aplicações
+
+- Reconhecimento facial.
+- Reconhecimento de voz.
+- Processamento de imagens.
+- Carros autônomos.
+- Modelos generativos de IA.
+
+## 3. Diferenças entre os conceitos
+
+| Tecnologia | Definição |
+|---|---|
+| Inteligência Artificial | Área que desenvolve sistemas capazes de realizar tarefas associadas à inteligência humana. |
+| Machine Learning | Subárea da IA que permite aprender padrões a partir de dados. |
+| Deep Learning | Subárea do Machine Learning que utiliza redes neurais com múltiplas camadas. |
+
+## 4. Hierarquia
+
+Inteligência Artificial
+└── Machine Learning
+    └── Deep Learning
