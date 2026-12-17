@@ -1,0 +1,198 @@
+
+# 🛠️ Ferramentas de Inteligência Artificial
+
+Neste módulo estão registradas as ferramentas de Inteligência Artificial conhecidas durante meus estudos.
+
+## 1. LM Studio — Executando IA localmente
+
+O LM Studio é uma ferramenta que permite executar modelos de Inteligência Artificial localmente no computador.
+
+### Como instalar?
+
+1. Acesse o site oficial.
+2. Baixe o aplicativo.
+3. Realize a instalação.
+4. Escolha um modelo compatível com seu computador.
+5. Baixe o modelo e inicie os testes.
+
+### Principais funcionalidades
+
+- Executar modelos de IA localmente.
+- Experimentar diferentes modelos.
+- Realizar testes sem depender de serviços externos durante a execução local.
+- Auxiliar no desenvolvimento de aplicações.
+
+É importante verificar os requisitos de memória RAM, armazenamento e processamento antes de baixar um modelo.
+
+🔗 Site: https://lmstudio.ai/
+
+---
+
+## 2. HuggingChat — Assistente Virtual
+
+O HuggingChat é um assistente virtual da plataforma Hugging Face que permite experimentar diferentes modelos de Inteligência Artificial.
+
+Ele pode auxiliar em tarefas, projetos e estudos.
+
+### Como utilizar?
+
+1. Acesse o site do HuggingChat.
+2. Crie uma conta, caso necessário.
+3. Escolha um modelo disponível.
+4. Inicie uma conversa.
+
+### Principais funcionalidades
+
+- Auxiliar nos estudos.
+- Responder perguntas.
+- Gerar textos.
+- Auxiliar na programação.
+- Experimentar diferentes modelos de IA.
+
+A plataforma Hugging Face também disponibiliza modelos e ferramentas que podem ser integrados a projetos, respeitando suas licenças e requisitos.
+
+🔗 Site: https://huggingface.co/chat/
+
+---
+
+## 3. Perplexity AI
+
+Perplexity é uma ferramenta de Inteligência Artificial voltada para pesquisas e respostas baseadas em fontes.
+
+Possui funcionalidades semelhantes às de outros assistentes de IA, mas tem como destaque a apresentação de referências e links utilizados nas pesquisas.
+
+### Principais funcionalidades
+
+- Pesquisar informações na internet.
+- Apresentar referências.
+- Resumir conteúdos.
+- Auxiliar em pesquisas acadêmicas.
+- Consultar notícias e informações atualizadas.
+
+Também pode oferecer recursos relacionados a imagens, dependendo da versão e do plano disponível.
+
+Mesmo quando apresenta referências, é importante verificar as fontes originais.
+
+🔗 Site: https://www.perplexity.ai/
+
+---
+
+## 4. ChatGPT e Gemini
+
+ChatGPT e Gemini são ferramentas de Inteligência Artificial generativa capazes de auxiliar em diferentes tarefas.
+
+### ChatGPT
+
+Pode auxiliar em atividades como:
+
+- Criação de textos.
+- Desenvolvimento de códigos.
+- Elaboração de scripts.
+- Criação de cartas e e-mails.
+- Explicação de conceitos.
+- Desenvolvimento de projetos.
+
+🔗 Site: https://chatgpt.com/
+
+### Gemini
+
+Pode auxiliar em atividades como:
+
+- Pesquisas.
+- Respostas informativas.
+- Análise de documentos.
+- Desenvolvimento de códigos.
+- Criação de conteúdos.
+- Integração com ferramentas do Google.
+
+🔗 Site: https://gemini.google.com/
+
+### Comparação
+
+Ambas as ferramentas possuem modelos treinados com grandes quantidades de dados, incluindo textos e códigos.
+
+Não existe uma ferramenta que seja necessariamente superior em todas as situações.
+
+O desempenho depende do modelo utilizado, da tarefa, dos recursos disponíveis e da qualidade das instruções fornecidas.
+
+---
+
+## 5. Napkin AI
+
+Napkin AI é uma ferramenta que transforma textos e ideias em representações visuais.
+
+Pode ser utilizada em trabalhos acadêmicos, apresentações e materiais profissionais.
+
+### Principais funcionalidades
+
+- Criação de diagramas.
+- Representação visual de ideias.
+- Organização de informações.
+- Criação de materiais para apresentações.
+- Ilustração de conceitos.
+
+🔗 Site: https://www.napkin.ai/
+
+---
+
+## 6. NotebookLM
+
+NotebookLM é uma ferramenta de Inteligência Artificial desenvolvida pelo Google, voltada para estudos e análise de fontes.
+
+Ela pode compreender e organizar informações presentes em documentos fornecidos pelo usuário.
+
+### Exemplos de materiais
+
+- Arquivos PDF.
+- Documentos.
+- Apresentações.
+- Textos.
+- Sites e outros formatos compatíveis.
+
+### Principais funcionalidades
+
+- Gerar resumos.
+- Criar guias de estudos.
+- Elaborar perguntas.
+- Organizar informações.
+- Criar materiais de revisão.
+- Explicar conteúdos.
+
+É importante verificar os formatos de arquivos atualmente suportados e conferir as respostas nas fontes originais.
+
+🔗 Site: https://notebooklm.google.com/
+
+---
+
+## 7. Freepik — Criação e edição de imagens com IA
+
+Freepik é uma plataforma de recursos gráficos e imagens que também oferece ferramentas de Inteligência Artificial.
+
+### Principais funcionalidades
+
+- Banco de imagens.
+- Criação de imagens com IA.
+- Edição de imagens.
+- Criação de materiais visuais.
+- Desenvolvimento de conteúdos gráficos.
+
+Pode ser utilizada em projetos pessoais, acadêmicos e profissionais, respeitando as condições de licenciamento.
+
+🔗 Site: https://www.freepik.com/
+
+---
+
+## 8. Resumo das ferramentas
+
+| Ferramenta | Principal finalidade |
+|---|---|
+| LM Studio | Executar modelos localmente |
+| HuggingChat | Experimentar modelos de IA |
+| Perplexity | Pesquisas com referências |
+| ChatGPT | Assistência, programação e geração de conteúdo |
+| Gemini | Assistência, pesquisas e geração de conteúdo |
+| Napkin AI | Diagramas e conteúdos visuais |
+| NotebookLM | Estudos e análise de fontes |
+| Freepik | Criação e edição de imagens |
+
+> Os recursos, planos e funcionalidades das ferramentas podem mudar ao longo do tempo.
