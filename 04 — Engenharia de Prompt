@@ -1,0 +1,117 @@
+
+# 🎯 Engenharia de Prompt
+
+## 1. O que é um prompt?
+
+Um prompt é uma instrução ou estímulo fornecido a um sistema de Inteligência Artificial para obter uma resposta ou comportamento específico.
+
+Para conseguir melhores resultados, é importante ser específico e detalhado ao formular uma solicitação.
+
+Um bom prompt ajuda a IA a compreender melhor o objetivo do usuário.
+
+## 2. Engenharia de Prompt
+
+Engenharia de Prompt é a prática de desenvolver, organizar, testar e aprimorar instruções fornecidas a modelos de Inteligência Artificial.
+
+O processo de fornecer instruções à IA é frequentemente chamado de prompting.
+
+Esse processo é semelhante a dar instruções a outra pessoa: fornecemos uma série de orientações para que ela compreenda a tarefa que precisa realizar.
+
+Quanto mais claras forem as instruções, maiores serão as chances de obter uma resposta adequada.
+
+## 3. Exemplos de prompts
+
+### Prompt pouco específico
+
+> Qual é o clima hoje?
+
+Problema: a pergunta não informa a localização desejada.
+
+### Prompt mais específico
+
+> Quero saber qual é a previsão do tempo de hoje em Taboão da Serra, São Paulo. Informe a temperatura mínima, máxima e a possibilidade de chuva.
+
+Esse prompt fornece mais informações e ajuda a IA a compreender o objetivo da solicitação.
+
+Para responder corretamente, a ferramenta também precisa ter acesso a dados meteorológicos atualizados.
+
+## 4. Formalizando Prompts
+
+A formalização de prompts consiste em organizar as informações fornecidas à IA.
+
+Uma estrutura pode conter cinco elementos principais:
+
+### 4.1. Papel
+
+Um papel a ser assumido pela Inteligência Artificial.
+
+Exemplo:
+
+> Aja como um engenheiro de software.
+
+### 4.2. Instrução ou tarefa
+
+Define o que a IA deve fazer.
+
+Exemplo:
+
+> Explique como criar uma API utilizando Python.
+
+### 4.3. Pergunta
+
+Representa o que o usuário deseja saber.
+
+Exemplo:
+
+> Qual é a capital do Brasil?
+
+### 4.4. Contexto
+
+Informações adicionais que ajudam a IA a compreender a solicitação.
+
+Exemplo:
+
+> Sou estudante de Análise e Desenvolvimento de Sistemas e estou aprendendo Python.
+
+### 4.5. Exemplos
+
+Amostras utilizadas para orientar e guiar a resposta.
+
+Exemplo:
+
+> Apresente a explicação utilizando exemplos simples de código.
+
+Nem todo prompt precisa conter os cinco elementos. A estrutura deve ser adaptada de acordo com a tarefa.
+
+## 5. Prompts de atuação
+
+Os prompts de atuação orientam a IA a assumir determinado papel para executar uma tarefa.
+
+### Exemplo: aprimorando um e-mail
+
+> Você é um especialista em comunicação profissional. Elabore um e-mail para um cliente avisando sobre um atraso no cronograma de entrega devido a problemas logísticos.
+
+### Exemplo: desenvolvimento de software
+
+> Você é um desenvolvedor backend especializado em Python e Flask. Analise meu código, identifique possíveis erros e explique como posso corrigi-los.
+
+### Exemplo: estudos
+
+> Você é um professor de Inteligência Artificial. Explique Machine Learning de maneira simples, utilizando exemplos do cotidiano.
+
+## 6. Boas práticas na criação de prompts
+
+- Seja claro e objetivo.
+- Forneça informações relevantes.
+- Defina o papel da IA quando necessário.
+- Explique o resultado esperado.
+- Utilize exemplos.
+- Defina o formato da resposta.
+- Revise as informações geradas.
+- Aprimore o prompt quando necessário.
+
+## 7. Conclusão
+
+Saber criar bons prompts é uma habilidade importante para utilizar a Inteligência Artificial de maneira eficiente.
+
+O objetivo não é apenas obter respostas, mas conseguir resultados relevantes, confiáveis e alinhados com a necessidade do usuário.
